@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feed - Passa a Bola</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 flex flex-col min-h-screen">
+
+  <!-- Topbar -->
+  <header class="flex items-center justify-between px-4 py-2 bg-white shadow-md">
+    <!-- Logo -->
+    <img src="logo.png" alt="Logo Passa a Bola" class="w-10 h-10">
+
+    <!-- Menu Desktop -->
+    <nav class="hidden sm:flex space-x-4 font-medium text-gray-700">
+      <a href="#" class="text-purple-800 border-b-2 border-purple-800 pb-1">Para Você</a>
+      <a href="#" class="hover:text-purple-700">Recentes</a>
+      <a href="#" class="hover:text-purple-700">Transferências</a>
+      <a href="#" class="hover:text-purple-700">Ligas</a>
+    </nav>
+
+    <!-- Ícone busca -->
+    <button class="text-gray-600 hover:text-purple-700">
+      🔍
+    </button>
+  </header>
+
+  <!-- Menu Mobile -->
+  <div class="flex sm:hidden overflow-x-auto border-b border-gray-200 text-sm">
+    <a href="#" class="flex-1 text-center py-2 text-purple-800 border-b-2 border-purple-800">Para Você</a>
+    <a href="#" class="flex-1 text-center py-2">Recentes</a>
+    <a href="#" class="flex-1 text-center py-2">Transferências</a>
+    <a href="#" class="flex-1 text-center py-2">Ligas</a>
+  </div>
+
+  <!-- Conteúdo -->
+  <main class="flex-1 p-4">
+    <h2 class="text-sm font-semibold text-green-700 mb-2">Em Alta 🔥</h2>
+
+    <!-- Grid Responsivo -->
+    <div class="grid gap-4 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+
+      <!-- Notícia 1 -->
+      <article class="bg-white rounded-lg shadow-md overflow-hidden">
+        <img src="noticia1.jpg" alt="Notícia" class="w-full h-40 object-cover">
+        <div class="p-3">
+          <h3 class="text-sm sm:text-base font-medium text-gray-800">
+            Com hat trick e goleadas, confira como foi a 13ª rodada do Brasileirão feminino.
+          </h3>
+        </div>
+      </article>
+
+      <!-- Notícia 2 -->
+      <article class="bg-white rounded-lg shadow-md overflow-hidden flex sm:flex-row">
+        <img src="noticia2.jpg" alt="Notícia" class="w-28 h-24 object-cover">
+        <div class="p-3">
+          <h3 class="text-sm sm:text-base font-medium text-gray-800">
+            Brasil estreia no futebol feminino da Olimpíada hoje. Veja quem joga.
+          </h3>
+        </div>
+      </article>
+
+      <!-- Notícia 3 -->
+      <article class="bg-white rounded-lg shadow-md overflow-hidden flex sm:flex-row">
+        <img src="noticia3.jpg" alt="Notícia" class="w-28 h-24 object-cover">
+        <div class="p-3">
+          <h3 class="text-sm sm:text-base font-medium text-gray-800">
+            Brasil leva vaga e vai encarar França nas quartas do futebol feminino nos Jogos Olímpicos Paris 2024.
+          </h3>
+        </div>
+      </article>
+
+      <!-- Notícia 4 -->
+      <article class="bg-white rounded-lg shadow-md overflow-hidden flex sm:flex-row">
+        <img src="noticia4.jpg" alt="Notícia" class="w-28 h-24 object-cover">
+        <div class="p-3">
+          <h3 class="text-sm sm:text-base font-medium text-gray-800">
+            As Brabas! Corinthians vence São Paulo e é campeão do Brasileirão Feminino!
+          </h3>
+        </div>
+      </article>
+    </div>
+
+    <!-- Favoritos -->
+    <h2 class="text-sm font-semibold text-green-700 mt-6 mb-2">Favoritos ⭐</h2>
+    <p class="text-gray-500 text-sm">Nenhuma notícia favoritada ainda.</p>
+  </main>
+
+  <!-- Navbar inferior -->
+  <footer class="bg-white shadow-inner border-t border-gray-200 flex justify-around items-center py-2">
+    <button class="text-purple-800">🏠</button>
+    <button class="text-gray-600 hover:text-purple-700">📑</button>
+    <button class="text-gray-600 hover:text-purple-700">⭐</button>
+    <button class="text-gray-600 hover:text-purple-700">👤</button>
+  </footer>
+
+</body>
+</html>

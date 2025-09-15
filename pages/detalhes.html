@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detalhes da Partida</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+  <!-- Header com placar -->
+  <header class="bg-black text-white py-4 px-3 flex flex-col items-center">
+    <div class="flex justify-between items-center w-full">
+      <button class="text-xl">←</button>
+      <div class="flex items-center space-x-4">
+        <img src="palmeiras.png" alt="Palmeiras" class="w-10 h-10">
+        <div class="text-center">
+          <p class="text-2xl font-bold">3 x 1</p>
+          <p class="text-gray-300 text-sm">Fim de jogo</p>
+        </div>
+        <img src="corinthians.png" alt="Corinthians" class="w-10 h-10">
+      </div>
+      <div class="w-6"></div>
+    </div>
+  </header>
+
+  <!-- Tabs -->
+  <nav class="flex justify-around border-b bg-white text-sm font-medium">
+    <a href="#" class="px-3 py-2 border-b-2 border-black text-black">Visão Geral</a>
+    <a href="#" class="px-3 py-2 text-gray-600 hover:text-black">Minuto a minuto</a>
+    <a href="#" class="px-3 py-2 text-gray-600 hover:text-black">Escalações</a>
+    <a href="#" class="px-3 py-2 text-gray-600 hover:text-black">Estatísticas</a>
+  </nav>
+
+  <!-- Conteúdo -->
+  <main class="flex-1 p-4 space-y-5">
+
+    <!-- Jogadora da Partida -->
+    <section>
+      <h2 class="text-black font-semibold mb-2">Jogadora da Partida</h2>
+      <div class="flex items-center bg-white shadow rounded-lg px-4 py-3">
+        <img src="fe-palermo.png" alt="Fê Palermo" class="w-12 h-12 rounded-full">
+        <p class="ml-3 font-medium text-gray-800">Fê Palermo</p>
+        <span class="ml-auto text-yellow-400 text-xl">★</span>
+      </div>
+    </section>
+
+<!-- Eventos -->
+<section>
+  <h2 class="text-black font-semibold mb-2">Eventos do Jogo</h2>
+  <div class="bg-white shadow rounded-lg divide-y text-sm">
+
+    <!-- Evento lado esquerdo -->
+    <div class="flex items-center px-3 py-2">
+      <span class="w-12 text-gray-600">1'</span>
+      <span class="ml-2 text-left flex-1">Laís Estevam ⚽</span>
+      <div class="w-12"></div>
+    </div>
+
+    <!-- Evento lado direito -->
+    <div class="flex items-center px-3 py-2">
+      <div class="w-12"></div>
+      <span class="mr-2 text-right flex-1">Fê Palermo ⚽</span>
+      <span class="w-12 text-gray-600 text-right">16'</span>
+    </div>
+
+    <!-- Evento lado esquerdo -->
+    <div class="flex items-center px-3 py-2">
+      <span class="w-12 text-gray-600">20'</span>
+      <span class="ml-2 text-left flex-1">Fê Palermo ⚽</span>
+      <div class="w-12"></div>
+    </div>
+
+    <!-- Substituição lado direito -->
+    <div class="flex items-center px-3 py-2">
+      <div class="w-12"></div>
+      <span class="mr-2 text-right flex-1 text-green-600">
+        Entra: Gisela Robledo <br>
+        <span class="text-red-600">Sai: Gabi Zanotti</span>
+      </span>
+      <span class="w-12 text-gray-600 text-right">39'</span>
+    </div>
+
+    <!-- Evento lado esquerdo -->
+    <div class="flex items-center px-3 py-2">
+      <span class="w-12 text-gray-600">51'</span>
+      <span class="ml-2 text-left flex-1">Fê Palermo ⚽</span>
+      <div class="w-12"></div>
+    </div>
+
+    <!-- Cartão lado direito -->
+    <div class="flex items-center px-3 py-2">
+      <div class="w-12"></div>
+      <span class="mr-2 text-right flex-1">Laís Estevam 🟨</span>
+      <span class="w-12 text-gray-600 text-right">70'</span>
+    </div>
+
+    <!-- Cartão lado esquerdo -->
+    <div class="flex items-center px-3 py-2">
+      <span class="w-12 text-gray-600">82'</span>
+      <span class="ml-2 text-left flex-1">Gisela Robledo 🟨</span>
+      <div class="w-12"></div>
+    </div>
+
+    <!-- Gol lado direito -->
+    <div class="flex items-center px-3 py-2">
+      <div class="w-12"></div>
+      <span class="mr-2 text-right flex-1">Gisela Robledo ⚽</span>
+      <span class="w-12 text-gray-600 text-right">90+2'</span>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Informações -->
+    <section>
+      <h2 class="text-black font-semibold mb-2">Informações</h2>
+      <div class="bg-white shadow rounded-lg p-4 space-y-2 text-sm">
+        <p><span class="font-bold">🏆 Competição:</span> Brasileirão Feminino Série A</p>
+        <p><span class="font-bold">📍 Estádio:</span> Allianz Parque</p>
+        <p><span class="font-bold">⚖️ Árbitro:</span> João Pinheiro</p>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
+

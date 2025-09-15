@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reels - Passa a Bola</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black h-screen w-screen flex flex-col">
+
+  <!-- Conteúdo principal -->
+  <main class="relative flex-1 flex items-center justify-center overflow-hidden">
+
+    <!-- Vídeo ou imagem -->
+    <img src="video-frame.jpg" alt="Vídeo" class="w-full h-full object-cover">
+
+    <!-- Logo -->
+    <div class="absolute top-2 left-2">
+      <img src="logo.png" alt="Logo" class="w-10 h-10">
+    </div>
+
+    <!-- Botões de interação -->
+    <div class="absolute right-3 bottom-24 flex flex-col items-center space-y-5 text-white text-xl">
+      <button class="hover:scale-110 transition">
+        ❤️
+      </button>
+      <button class="hover:scale-110 transition">
+        💬
+      </button>
+      <button class="hover:scale-110 transition">
+        🔗
+      </button>
+    </div>
+
+    <!-- Legenda -->
+    <div class="absolute bottom-20 left-3 text-white text-sm sm:text-base">
+      <p><span class="font-bold">@jogadora</span> A terapia de quem gosta de jogar ⚽ Melhor é você aqui ✨</p>
+    </div>
+  </main>
+
+  <!-- Menu inferior fixo -->
+  <nav class="bg-white border-t flex justify-around items-center py-2 text-gray-700 text-xl">
+    <button class="flex flex-col items-center">
+      <span>🏠</span>
+    </button>
+    <button class="flex flex-col items-center">
+      <span>📋</span>
+    </button>
+    <button class="flex flex-col items-center">
+      <span>⚽</span>
+    </button>
+    <button class="flex flex-col items-center">
+      <span>👤</span>
+    </button>
+  </nav>
+
+</body>
+</html>
